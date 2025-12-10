@@ -1,0 +1,217 @@
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8080
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug:127.0.0.1 - - [10/Dec/2025 12:01:13] "GET /v1/users HTTP/1.1" 200 -
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8080
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:__main__:OPERATION OK: Método GET users ejecutado correctamente
+INFO:werkzeug:127.0.0.1 - - [10/Dec/2025 12:05:56] "GET /v1/users HTTP/1.1" 200 -
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:__main__:OPERATION OK: Método GET users ejecutado correctamente
+INFO:werkzeug:127.0.0.1 - - [10/Dec/2025 12:08:29] "GET /v1/users HTTP/1.1" 200 -
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+WARNING:__main__:AUTH NOT SUCCESS: Bearer token incorrecto
+INFO:werkzeug:127.0.0.1 - - [10/Dec/2025 12:15:22] "[31m[1mPOST /v1/users HTTP/1.1[0m" 401 -
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:werkzeug: * Detected change in 'c:\\Users\\Netec\\Desktop\\miapi\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8080
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 796-418-580
+INFO:__main__:OPERATION OK: Método GET users ejecutado correctamente
+INFO:werkzeug:127.0.0.1 - - [10/Dec/2025 12:25:48] "GET /v1/users HTTP/1.1" 200 -
+WARNING:__main__:AUTH NOT SUCCESS: Bearer token incorrecto
+INFO:werkzeug:127.0.0.1 - - [10/Dec/2025 12:26:06] "[31m[1mPOST /v1/users HTTP/1.1[0m" 401 -
+INFO:__main__:INSERT SUCCESS: Ivonne, 27
+INFO:werkzeug:127.0.0.1 - - [10/Dec/2025 12:26:37] "[35m[1mPOST /v1/users HTTP/1.1[0m" 201 -
+WARNING:__main__:BODY INCOMPLETO: Faltan argumentos en el cuerpo del request
+INFO:werkzeug:127.0.0.1 - - [10/Dec/2025 12:27:01] "[31m[1mPOST /v1/users HTTP/1.1[0m" 400 -
+WARNING:__main__:VALUE ERROR: Ivonne o a son invalidos
+INFO:werkzeug:127.0.0.1 - - [10/Dec/2025 12:28:09] "[31m[1mPOST /v1/users HTTP/1.1[0m" 400 -
+INFO:__main__:INSERT SUCCESS: Ivonne, 5
+INFO:werkzeug:127.0.0.1 - - [10/Dec/2025 12:28:18] "[35m[1mPOST /v1/users HTTP/1.1[0m" 201 -
+INFO:__main__:INSERT SUCCESS: Ivonne, 25
+INFO:werkzeug:127.0.0.1 - - [10/Dec/2025 12:28:35] "[35m[1mPOST /v1/users HTTP/1.1[0m" 201 -
+INFO:__main__:OPERATION OK: Método GET users ejecutado correctamente
+INFO:werkzeug:127.0.0.1 - - [10/Dec/2025 12:28:39] "GET /v1/users HTTP/1.1" 200 -
